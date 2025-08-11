@@ -11,6 +11,7 @@ First, setup a python environment can be venv or miniconda, Python 3.12 is teste
 ```
 cd agents/
 
+
 # Install all python dependencies
 pip install -r requirements.txt
 
@@ -21,6 +22,10 @@ python console.py --host http://play.agentworld.io:7001 \
 --username test1 \
 --password test1
 ```
+
+You should see this:
+
+<img width="1058" height="598" alt="Screenshot 2025-08-11 at 12 17 43" src="https://github.com/user-attachments/assets/aa7c773f-fc4e-44ed-994b-1236078a3479" />
 
 ## === Option 2: Connect to local game
 
