@@ -1,5 +1,11 @@
 ## === Option 1: Connection play.agentworld.io
 
+Check develop branch
+
+```
+git checkout develop
+```
+
 First, setup a python environment can be venv or miniconda, Python 3.12 is tested.
 
 ```
