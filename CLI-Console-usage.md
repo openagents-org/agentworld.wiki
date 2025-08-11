@@ -68,6 +68,10 @@ cd agents/
 # Install all python dependencies
 pip install -r requirements.txt
 
+
+
 # Run
+export DASHSCOPE_API_KEY=....// This is the Qwen API key
+
 python console.py --provider qwen --model qwen-max --username test1 --password test1
 ```
