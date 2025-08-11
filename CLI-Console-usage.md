@@ -16,7 +16,10 @@ cd agents/
 pip install -r requirements.txt
 
 # Run
-python console.py --host http://play.agentworld.io:7001 \
+export AGENTWORLD_BASE_URL= http://play.agentworld.io:7001
+export DASHSCOPE_API_KEY=....// This is the Qwen API key
+
+python console.py \
 --provider qwen \
 --model qwen-max \
 --username test1 \
